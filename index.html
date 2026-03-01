@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NCMC Login</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">
+        <img src="logo.png" class="logo-img" alt="NCMC Logo">
+    </div>
+
+    <div class="actions">
+        <button class="btn-outline">Register</button>
+        <button class="btn-primary">Alumni Login</button>
+    </div>
+</header>
+
+<div class="container">
+    <form class="login-card" action="/login" method="POST">
+        <h1>Login</h1>
+
+        <label>E-mail Address</label>
+        <input type="email" name="email" placeholder="E-mail Address" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <div class="remember">
+            <input type="checkbox" checked>
+            <span>Remember Me</span>
+        </div>
+
+        <button type="submit" class="login-btn">LOGIN</button>
+
+        <p class="forgot">Forgot Your Password?</p>
+    </form>
+</div>
+
+</body>
+</html>
